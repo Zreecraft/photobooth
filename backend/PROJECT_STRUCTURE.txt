@@ -1,0 +1,34 @@
+photobrut/
+├── backend/
+│   ├── main.py                 # FastAPI app entry
+│   ├── config.py               # Configuration
+│   ├── database.py             # SQLAlchemy engine
+│   ├── models.py               # Database models
+│   ├── schemas.py              # Pydantic schemas
+│   ├── auth.py                 # JWT authentication
+│   ├── alembic.ini             # Alembic config
+│   ├── requirements.txt        # Python dependencies
+│   ├── .env.example            # Environment variables template
+│   ├── routers/
+│   │   ├── auth.py             # Register/Login API
+│   │   ├── categories.py       # CRUD Categories
+│   │   ├── templates.py        # CRUD Templates
+│   │   ├── upload.py           # File upload
+│   │   └── ai.py               # AI generation + auto-layout
+│   ├── services/
+│   │   ├── ai_service.py       # Pollinations.ai + prompt engine
+│   │   └── layout_service.py   # Auto-layout logic
+│   ├── alembic/                # Database migrations
+│   └── uploads/                # Image storage
+│
+├── src/                        # Frontend React
+│   ├── services/
+│   │   ├── apiService.js       # NEW: API client for backend
+│   │   ├── aiService.js        # UPDATED: Backend API + fallback
+│   │   └── storageService.js   # UPDATED: Async + API support
+│   └── pages/
+│       ├── LoginPage.jsx       # NEW: Auth login page
+│       ├── CategoryFramePage.jsx  # UPDATED: Async storage
+│       ├── TemplateFramePage.jsx  # UPDATED: Async storage + backend AI
+│       └── BoothModePage.jsx      # UPDATED: Async storage
+```
